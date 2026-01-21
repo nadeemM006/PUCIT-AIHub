@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources | PUCIT AI Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+       <!-- header and navigation starts-->
+        <header>
+            <div class="row">
+                <div class="logo">
+                    <a href="index.html"><img src="imgs/pucit_logo_png.jpg" alt="Pucit logo"></a>
+                    <span>PUCIT AI HUB</span>
+                </div>
+                <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                    <li><a href="faculty.html">Faculty</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                </nav>
+            </div>
+            <div class="menu-toggle">☰</div>
+        </header>
+    <!-- header and navigation ends-->
+
+<body>
+    <div>
+        <main class="mainDiv">
+            <h1>Semester 1 Study Resources</h1>
+            <div class="resources">
+        
+            <!-- Notes Section -->
+            <div class="section">
+                <h2>Lecture Notes</h2>
+                <ul class="subject-list" id="notes-list">
+                    <li onclick="showNotes('subject1')">Applications of ICT</li>
+                    <li onclick="showNotes('subject2')">Applied Physics</li>
+                    <li onclick="showNotes('subject3')">DLD</li>
+                    <li onclick="showNotes('subject4')">Islamic Studies</li>
+                    <li onclick="showNotes('subject5')">Pakistan Studies</li>
+                    <li onclick="showNotes('subject6')">Functional English</li>
+                    <li onclick="showNotes('subject7')">MD-1</li>
+                    <li onclick="showNotes('subject8')">Quran Translation-1</li>
+                </ul>
+
+            <div id="notes-display" class="display-area">
+                <!-- Notes PDF or link will appear here -->
+                <p>Select a subject to view notes</p>
+            </div>
+        </div>
+
+        <!-- Recommended Books Section -->
+        <div class="section">
+            <h2>Recommended Books</h2>
+            <ul class="subject-list" id="books-list">
+                <li onclick="showBooks('subject1')">Applications of ICT</li>
+                <li onclick="showBooks('subject2')">Applied Physics</li>
+                <li onclick="showBooks('subject3')">DLD</li>
+                <li onclick="showBooks('subject4')">Islamic Studies</li>
+                <li onclick="showBooks('subject5')">Pakistan Studies</li>
+                <li onclick="showBooks('subject6')">Functional English</li>
+                <li onclick="showBooks('subject7')">MD-1</li>
+                <li onclick="showBooks('subject8')">Quran Translation-1</li>
+            </ul>
+
+            <div id="books-display" class="display-area">
+                <!-- Recommended books info will appear here -->
+                <p>Select a subject to view recommended books</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/resources.js"></script>
+            
+            
+        
+    </main>
+     <!--Footer starts-->
+        <footer class="site-footer">
+    <div class="footer-container">
+
+        <div class="footer-col">
+            <h3>PUCIT AI Hub</h3>
+            <p>
+                An academic platform dedicated to supporting BS Artificial
+                Intelligence students through quality learning resources,
+                courses, and research exposure.
+            </p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Academics</h4>
+            <ul>
+                <li><a href="faculty.html">Faculty</a></li>
+                <li><a href="blogs.html">Research</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                
+        </div>
+
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <p>Muhammad Nadeem</p>
+            <p>Ghulam Mubeen</p>
+            <p>Email: baif25m006@pucit.edu.pk</p>
+            <p>Email: infowithmubeen@gmail.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        &copy; 2025 PUCIT AI Hub · All Rights Reserved
+    </div>
+</footer>
+
+        <!--Footer ends-->
+
+
+    </div>
+    
+</body>
+</html>
